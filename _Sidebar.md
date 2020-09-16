@@ -6,3 +6,5 @@
 
 * [ESLint and Prettier](https://github.com/zeta-o/coderiosity/wiki/ESLint-and-Prettier)
 
+* [Gitmoji code](https://github.com/zeta-o/coderiosity/wiki/Gitmoji-code-for-commit-messages) 
+
