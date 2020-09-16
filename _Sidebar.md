@@ -4,5 +4,5 @@
 
 **Initial Settings**
 
-* [esLint and Prettier](https://github.com/zeta-o/coderiosity/wiki/ESLint-and-Prettier)
+* [ESLint and Prettier](https://github.com/zeta-o/coderiosity/wiki/ESLint-and-Prettier)
 
