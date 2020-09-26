@@ -8,3 +8,5 @@
 
 * [Gitmoji code](https://github.com/zeta-o/coderiosity/wiki/Gitmoji-code-for-commit-messages) 
 
+* [Cypress] (https://github.com/zeta-o/coderiosity/wiki/Cypress)
+
