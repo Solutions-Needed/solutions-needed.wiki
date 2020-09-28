@@ -2,6 +2,10 @@
 
 * [Home](https://github.com/zeta-o/coderiosity/wiki)
 
+* [About us](https://github.com/zeta-o/coderiosity/wiki)
+
+* [Libraries](https://github.com/zeta-o/coderiosity/wiki)
+
 **Initial Settings**
 
 * [Cypress](https://github.com/zeta-o/coderiosity/wiki/Cypress)
