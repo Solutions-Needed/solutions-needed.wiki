@@ -4,7 +4,7 @@
 
 * [About us](https://github.com/zeta-o/coderiosity/wiki/About-us)
 
-* [Libraries](https://github.com/zeta-o/coderiosity/Libraries)
+* [Libraries](https://github.com/zeta-o/coderiosity/wiki/Libraries)
 
 **Initial Settings**
 
