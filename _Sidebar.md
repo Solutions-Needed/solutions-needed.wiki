@@ -1,17 +1,13 @@
 **Wiki**
 
 * [Home](https://github.com/zeta-o/coderiosity/wiki)
-
 * [About us](https://github.com/zeta-o/coderiosity/wiki/About-us)
-
 * [Libraries](https://github.com/zeta-o/coderiosity/wiki/Libraries)
 
 **Initial Settings**
 
 * [Cypress](https://github.com/zeta-o/coderiosity/wiki/Cypress)
-
 * [ESLint and Prettier](https://github.com/zeta-o/coderiosity/wiki/ESLint-and-Prettier)
-
 * [Gitmoji code](https://github.com/zeta-o/coderiosity/wiki/Gitmoji-code-for-commit-messages) 
 
 **Implementation**
