@@ -2,9 +2,9 @@
 
 * [Home](https://github.com/zeta-o/coderiosity/wiki)
 
-* [About us](https://github.com/zeta-o/coderiosity/wiki)
+* [About us](https://github.com/zeta-o/coderiosity/wiki/About-us)
 
-* [Libraries](https://github.com/zeta-o/coderiosity/wiki)
+* [Libraries](https://github.com/zeta-o/coderiosity/Libraries)
 
 **Initial Settings**
 
