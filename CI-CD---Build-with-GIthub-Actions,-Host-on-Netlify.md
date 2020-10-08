@@ -12,3 +12,11 @@ FALTA AGREGAR UN CODE
 
 We can also set the workflow so it run test again before pushing the code to the host, as an additional quality measure.
 And thats pretty much it! We have succesfully created a basic workflow with Github Actions and Netlify
+
+
+
+Rerences and further info:
+https://medium.com/@MarekPukaj/build-with-github-actions-host-on-netlify-ebf5fa505616
+https://docs.github.com/en/free-pro-team@latest/actions/learn-github-actions
+https://dev.to/curtiscodes/ci-cd-pipeline-with-netlify-and-github-actions-bcm
+https://github.com/netlify/actions/tree/master/cli
