@@ -1,0 +1,14 @@
+A workflow is known as several instructions that get executed by themselves once the programmer run a specific command, meaning the programmer can run all test and configurations to save correctly a code, only by typing one terminal command.
+
+Github actions is a tool offered by default to all repositories located in Github, and allows you to create workflows within the repositories for them to be executed automatically once you push data into the repo. This tools helps you creating a CI/CD environment.
+
+In this particular case, we will set up a worklow in Github actions that will run every time we push some code into the dev branch, more specifically, it will update the information in the host of our project, Netlify.
+
+The first thing we have to do is create copy folders of the branches of our project (your react folders) in Netlify, using the drag and drop tools at the bottom list of Netlify, we create it this way so it maintains (at least for now) disconnected from git. 
+After that, we should create a `NETLIFY_AUTH_TOKEN` (go to User settings > applications > New acces token), and after that save that token in your Github repo, in the Secrets section, and `NETLIFY_SITE_ID` (Settings > Site Information > APP ID), be sure to save them with the same name.
+After that its time to create your .yml workflow document in the Github repo for the `dev` branch, something like this:
+
+FALTA AGREGAR UN CODE 
+
+We can also set the workflow so it run test again before pushing the code to the host, as an additional quality measure.
+And thats pretty much it! We have succesfully created a basic workflow with Github Actions and Netlify
