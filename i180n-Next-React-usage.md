@@ -29,10 +29,9 @@ In the _app.js file imports i18n as follow:
 `import 'i18n';`
 
 In the file you want to use it:
-`
+
 import { useTranslation } from 'react-i18next';
 ...
 
 const { t } = useTranslation();
 return <ComingSoonTitle>{t('<the label configured on resources.json file>')}</ComingSoonTitle>;
-`
