@@ -2,7 +2,6 @@
 ## Configuration
 In the folder i18n exist an index file with the configuration as follow:
 
-`
 import i18n from 'i18next';
 import { initReactI18next } from 'react-i18next';
 import resources from './resources.json';
@@ -21,7 +20,7 @@ i18n
   });
 
 export default i18n;
-`
+
 
 Additionally, the configuration of labels and texts is on resources.json.
 
