@@ -26,4 +26,10 @@ export default Theme;
 
 Those are the default values for the project. Furthermore, you are able to change those values whenever is considered necessarily.
 
-## Usage
+### Usage
+In the component or page file you decide, firstable import the following libraries:
+
+```javascript
+import styled, { ThemeProvider } from 'styled-components';
+import Theme from '../../styles/Theme';
+```
