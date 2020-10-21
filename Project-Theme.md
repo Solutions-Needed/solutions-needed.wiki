@@ -1,5 +1,6 @@
 # Project Theme 
 ## Developed using Styled-Components
+### Configuration
 Go to the src/styles folder. Then look up for the Theme.js file. Inside, you'll see the following code:
 
 ```javascript
@@ -22,3 +23,5 @@ const Theme = {
 
 export default Theme;
 ```
+
+Those are the default values for the project. Furthermore, you are able to change those values whenever is considered necessarily.
