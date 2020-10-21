@@ -46,7 +46,7 @@ const ComingSoonTitle = styled.h1`
   padding: 100px;
 `;
 ```
-Look that color of the **h1** is using the primary property of the project **Theme**. 
+Look that the **h1** is using the primary color property of the project **Theme**. 
 
 Finally, if you decided to wrap your components in a ThemeProvider wrapper component for the arrow function, do the following code:
 
@@ -63,3 +63,5 @@ const ComingSoonPage = () => {
   );
 };
 ```
+
+Look that the **ThemeProvider** wrapper component is referenced by the **theme** object and all components use those styles.
