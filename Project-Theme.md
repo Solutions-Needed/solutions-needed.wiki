@@ -34,4 +34,15 @@ import styled, { ThemeProvider } from 'styled-components';
 import Theme from '../../styles/Theme';
 ```
 
-The **ThemeProvider** is the wrapper component which contains all the properties. Also, the **Theme** object, which is an object literal with the properties we reference in our styled-components.
+The **ThemeProvider** is the wrapper component which contains all the properties. Also, the **Theme** object, which is an object with the properties we reference in our styled-components.
+
+To edit the component, you need to referenced the properties of props.theme in our styled-components CSS:
+
+```javascript
+const ComingSoonTitle = styled.h1`
+  font-size: 75px;
+  color: ${(props) => props.theme.colors.primary};
+  text-align: center;
+  padding: 100px;
+`;
+```
