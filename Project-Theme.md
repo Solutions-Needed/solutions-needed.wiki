@@ -46,3 +46,20 @@ const ComingSoonTitle = styled.h1`
   padding: 100px;
 `;
 ```
+Look that color of the **h1** is using the primary property of the project **Theme**. 
+
+Finally, if you decided to wrap your components in a ThemeProvider wrapper component for the arrow function, do the following code:
+
+```javascript
+const ComingSoonPage = () => {
+  const { t } = useTranslation();
+  return (
+    <ThemeProvider theme={Theme}>
+      <div className="py-20">
+        <LogoImg src="/assets/images/SolutionsNeededLogo.png" alt="Logo" />
+        <ComingSoonTitle>{t('COMING_SOON_TITLE')}</ComingSoonTitle>
+      </div>
+    </ThemeProvider>
+  );
+};
+```
