@@ -27,9 +27,11 @@ export default Theme;
 Those are the default values for the project. Furthermore, you are able to change those values whenever is considered necessarily.
 
 ### Usage
-In the component or page file you decide, firstable import the following libraries:
+In the component or page file you want, firstable import the following libraries:
 
 ```javascript
 import styled, { ThemeProvider } from 'styled-components';
 import Theme from '../../styles/Theme';
 ```
+
+The **ThemeProvider** is the wrapper component which contains all the properties. Also, the **Theme** object, which is an object literal with the properties we reference in our styled-components.
