@@ -64,4 +64,4 @@ const ComingSoonPage = () => {
 };
 ```
 
-Look that the **ThemeProvider** wrapper component is referenced by the **theme** object and all components use those styles.
+Look that the **ThemeProvider** wrapper component is referenced by the **Theme** object and all components use those styles.
