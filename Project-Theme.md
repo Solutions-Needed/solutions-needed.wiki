@@ -25,3 +25,5 @@ export default Theme;
 ```
 
 Those are the default values for the project. Furthermore, you are able to change those values whenever is considered necessarily.
+
+## Usage
