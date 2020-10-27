@@ -17,4 +17,4 @@
 * [Netlify + Next.js](https://github.com/zeta-o/coderiosity/wiki/Netlify---Next.js)
 * [i18n Implementation](https://github.com/zeta-o/solutions-needed/wiki/i180n-Next-React-usage)
 * [Project Theme](https://github.com/zeta-o/solutions-needed/wiki/Project-Theme)
-
+* [Sentry](https://github.com/zeta-o/solutions-needed/wiki/Sentry)
