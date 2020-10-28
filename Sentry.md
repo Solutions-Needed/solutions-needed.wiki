@@ -32,3 +32,10 @@ ReactDOM.render(<App />, document.getElementById("root"));
 // Can also use with React Concurrent Mode
 // ReactDOM.createRoot(document.getElementById('root')).render(<App />);
 ```
+
+### Usage
+You can trigger your first event from your development environment by raising an exception somewhere within your application. An example of this would be rendering a button whose onClick handler attempts to invoke a method that does not exist:
+
+```javascript
+return <button onClick={methodDoesNotExist}>Break the world</button>;
+```
